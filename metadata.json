@@ -1,0 +1,5 @@
+{
+  "name": "Police Suspect Face Recognition",
+  "description": "A web application for a police department to identify suspects using face recognition technology. It allows searching a database with an image and adding new suspects to the system.",
+  "requestFramePermissions": []
+}
